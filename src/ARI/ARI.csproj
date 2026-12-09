@@ -44,7 +44,7 @@
     <PackageReference Include="Microsoft.Extensions.Http" Version="11.0.1" Condition="'$(TargetFramework)' == 'net11.0'" />
     <PackageReference Include="Cake.Bridge.DependencyInjection" Version="2026.12.9.968" />
     <PackageReference Include="Cake.Common" Version="7.0.0" />
-    <PackageReference Include="Devlead.Console" Version="2026.11.12.1057" />
+    <PackageReference Include="Devlead.Console" Version="2026.12.9.1106" />
   </ItemGroup>
 
   <ItemGroup>
