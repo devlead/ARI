@@ -42,7 +42,7 @@
     </PackageReference>
     <PackageReference Include="Verify.NUnit" Version="33.9.0" />
     <PackageReference Include="Devlead.Testing.MockHttp" Version="2026.12.9.1167" />
-    <PackageReference Include="Cake.Testing" Version="7.0.0" />
+    <PackageReference Include="Cake.Testing" Version="7.1.0" />
     <PackageReference Include="NSubstitute" Version="6.2.0" />
   </ItemGroup>
 
