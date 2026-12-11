@@ -11,7 +11,8 @@ Setup(
         InstallTool("dotnet:https://api.nuget.org/v3/index.json?package=DPI&version=2026.12.9.594");
         var assertedVersions = context.GitVersion(new GitVersionSettings
             {
-                OutputType = GitVersionOutput.Json
+                OutputType = GitVersionOutput.Json,
+                MinToolVersion = 7
             });
 
         var branchName = assertedVersions.BranchName;
