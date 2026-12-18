@@ -40,7 +40,7 @@
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
       <PrivateAssets>all</PrivateAssets>
     </PackageReference>
-    <PackageReference Include="Verify.NUnit" Version="33.9.3" />
+    <PackageReference Include="Verify.NUnit" Version="33.9.4" />
     <PackageReference Include="Devlead.Testing.MockHttp" Version="2026.12.9.1167" />
     <PackageReference Include="Cake.Testing" Version="7.1.0" />
     <PackageReference Include="NSubstitute" Version="6.2.0" />
